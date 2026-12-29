@@ -1,7 +1,7 @@
 # Nhật ký giữ - sửa - loại bỏ: trang Mũ Xinh Đi Học
 
-Họ tên: ...
-Lớp: ...
+Họ tên: Nguyễn Duy Minh Hà
+Lớp: CNTT1
 
 Mỗi dòng là một đoạn mã bạn đã soát (ghi tệp và dòng). Ít nhất 6 dòng, trong đó ít nhất 2 dòng "Giữ".
 Cột bằng chứng ghi điều công cụ báo hoặc điều bạn đo được: tên mục của script, thông báo của trình kiểm W3C, quy tắc đang thắng trong ngăn Styles (kể cả khối `@media` nào), chiều cao hay bề rộng đo bằng DevTools ở một bề rộng cụ thể (320, 390, 768, 1024, 1280 px), số thẻ mỗi dòng.
