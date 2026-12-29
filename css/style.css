@@ -30,7 +30,7 @@ img {
   height: auto;
 }
 
-/* Phần đầu trang: điện thoại xếp dọc, có nút Menu để mở danh sách */
+/* Phần đầu trang: điện thoại xếp dọc, menu luôn hiện */
 .site-header {
   display: flex;
   flex-direction: column;
@@ -207,6 +207,7 @@ main {
   }
 
   .filter-panel {
+    display: block;
     flex: 0 0 220px;
   }
 
